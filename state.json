@@ -1,13 +1,13 @@
 {
   "account_number": "926627357",
-  "account_value": 6709.08,
+  "account_value": 6999.96,
   "buying_power": 447.82,
   "cash": 447.82,
   "high_water_mark": 10338.52,
-  "prior_session_value": 6709.08,
+  "prior_session_value": 6999.96,
   "last_trade_date": "2026-11-03",
   "trades_today": 0,
-  "last_updated": "2026-11-27T16:06:35.740136+00:00",
+  "last_updated": "2026-11-30T16:07:28Z",
   "build_phase": "active",
   "schema_version": "1.2",
   "drawdown_pct": 35.11,
@@ -15,197 +15,581 @@
   "pending_proposals": {},
   "positions": {
     "NVDA": {
-      "value": 1457.15,
-      "pct": 0.2172,
+      "value": 1471.34,
+      "pct": 0.210193,
       "shares": 9.832297,
       "price": 148.2,
       "avg_cost": 196.64
     },
     "AVGO": {
-      "value": 1036.24,
-      "pct": 0.1545,
+      "value": 1082.07,
+      "pct": 0.154582,
       "shares": 3.334114,
       "price": 310.8,
       "avg_cost": 393.85
     },
     "MU": {
-      "value": 616.73,
-      "pct": 0.0919,
+      "value": 664.1,
+      "pct": 0.094873,
       "shares": 0.967392,
       "price": 637.52,
       "avg_cost": 1088.85
     },
     "CEG": {
-      "value": 299.73,
-      "pct": 0.0447,
+      "value": 304.14,
+      "pct": 0.043449,
       "shares": 1.276686,
       "price": 234.77,
       "avg_cost": 274.99
     },
     "GEV": {
-      "value": 263.55,
-      "pct": 0.0393,
+      "value": 278.59,
+      "pct": 0.039798,
       "shares": 0.363271,
       "price": 725.4812,
       "avg_cost": 1101.6
     },
     "VST": {
-      "value": 352.95,
-      "pct": 0.0526,
+      "value": 362.99,
+      "pct": 0.051856,
       "shares": 2.893021,
       "price": 122.0,
       "avg_cost": 155.92
     },
     "BE": {
-      "value": 397.37,
-      "pct": 0.0592,
+      "value": 430.09,
+      "pct": 0.061442,
       "shares": 2.466602,
       "price": 161.1,
       "avg_cost": 256.61
     },
     "RIOT": {
-      "value": 209.48,
-      "pct": 0.0312,
+      "value": 222.04,
+      "pct": 0.03172,
       "shares": 12.077217,
       "price": 17.345,
       "avg_cost": 22.68
     },
     "CORZ": {
-      "value": 252.85,
-      "pct": 0.0377,
+      "value": 272.87,
+      "pct": 0.038982,
       "shares": 22.626185,
       "price": 11.175,
       "avg_cost": 22.76
     },
     "IREN": {
-      "value": 148.4,
-      "pct": 0.0221,
+      "value": 162.2,
+      "pct": 0.023171,
       "shares": 11.079043,
       "price": 13.395,
       "avg_cost": 45.66
     },
     "CRWV": {
-      "value": 236.19,
-      "pct": 0.0352,
+      "value": 259.3,
+      "pct": 0.037043,
       "shares": 5.540514,
       "price": 42.6299,
       "avg_cost": 90.33
     },
     "NBIS": {
-      "value": 119.55,
-      "pct": 0.0178,
+      "value": 130.67,
+      "pct": 0.018667,
       "shares": 1.361138,
       "price": 87.83,
       "avg_cost": 224.34
     },
     "APLD": {
-      "value": 240.45,
-      "pct": 0.0358,
+      "value": 254.0,
+      "pct": 0.036287,
       "shares": 18.697441,
       "price": 12.86,
       "avg_cost": 32.51
     },
     "ASML": {
-      "value": 230.38,
-      "pct": 0.0343,
+      "value": 235.37,
+      "pct": 0.033625,
       "shares": 0.176481,
       "price": 1305.42,
       "avg_cost": 1141.14
     },
     "AMD": {
-      "value": 137.11,
-      "pct": 0.0204,
+      "value": 142.52,
+      "pct": 0.02036,
       "shares": 0.330279,
       "price": 415.12,
       "avg_cost": 505.63
     },
     "AMAT": {
-      "value": 82.3,
-      "pct": 0.0123,
+      "value": 88.44,
+      "pct": 0.012635,
       "shares": 0.262582,
       "price": 313.43,
       "avg_cost": 637.06
     },
     "MRVL": {
-      "value": 86.54,
-      "pct": 0.0129,
+      "value": 89.76,
+      "pct": 0.012823,
       "shares": 0.626885,
       "price": 138.04,
       "avg_cost": 266.52
     },
     "VRT": {
-      "value": 96.37,
-      "pct": 0.0144,
+      "value": 101.65,
+      "pct": 0.014521,
       "shares": 0.544555,
       "price": 176.97,
       "avg_cost": 306.73
     }
   },
   "tax_lots": [
-    {"symbol": "NVDA", "quantity": 2.404387, "cost_basis": 190.115, "acquired": "2026-01-05", "term": "short"},
-    {"symbol": "NVDA", "quantity": 0.432549, "cost_basis": 184.95, "acquired": "2026-01-13", "term": "short"},
-    {"symbol": "NVDA", "quantity": 1.351533, "cost_basis": 184.975, "acquired": "2026-02-02", "term": "short"},
-    {"symbol": "NVDA", "quantity": 0.509762, "cost_basis": 179.77, "acquired": "2026-02-27", "term": "short"},
-    {"symbol": "NVDA", "quantity": 0.827746, "cost_basis": 181.215, "acquired": "2026-03-03", "term": "short"},
-    {"symbol": "NVDA", "quantity": 0.000459, "cost_basis": 174.15, "acquired": "2026-04-02", "term": "short"},
-    {"symbol": "NVDA", "quantity": 0.01, "cost_basis": 208.73, "acquired": "2026-06-05", "term": "short"},
-    {"symbol": "NVDA", "quantity": 4.284288, "cost_basis": 210.07, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "AVGO", "quantity": 2.084406, "cost_basis": 407.79, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "AVGO", "quantity": 0.677894, "cost_basis": 380.59, "acquired": "2026-06-24", "term": "short"},
-    {"symbol": "AVGO", "quantity": 0.563066, "cost_basis": 358.65, "acquired": "2026-09-21", "term": "short"},
-    {"symbol": "MU", "quantity": 0.656742, "cost_basis": 1142.0, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "MU", "quantity": 0.076589, "cost_basis": 1189.22, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "MU", "quantity": 0.233789, "cost_basis": 906.58, "acquired": "2026-08-06", "term": "short"},
-    {"symbol": "CEG", "quantity": 1.274665, "cost_basis": 275.01, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "GEV", "quantity": 0.314954, "cost_basis": 1111.27, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "GEV", "quantity": 0.048111, "cost_basis": 1039.24, "acquired": "2026-07-17", "term": "short"},
-    {"symbol": "VST", "quantity": 1.826818, "cost_basis": 164.22, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "VST", "quantity": 1.058873, "cost_basis": 141.63, "acquired": "2026-08-05", "term": "short"},
-    {"symbol": "BE", "quantity": 0.275313, "cost_basis": 252.74, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "BE", "quantity": 0.048913, "cost_basis": 273.34, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "BE", "quantity": 0.762636, "cost_basis": 327.81, "acquired": "2026-06-19", "term": "short"},
-    {"symbol": "BE", "quantity": 0.476531, "cost_basis": 209.85, "acquired": "2026-07-17", "term": "short"},
-    {"symbol": "BE", "quantity": 0.247414, "cost_basis": 202.09, "acquired": "2026-07-24", "term": "short"},
-    {"symbol": "BE", "quantity": 0.65628, "cost_basis": 228.56, "acquired": "2026-10-16", "term": "short"},
-    {"symbol": "IREN", "quantity": 0.555324, "cost_basis": 48.05, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "IREN", "quantity": 0.101956, "cost_basis": 60.81, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "IREN", "quantity": 2.709343, "cost_basis": 58.69, "acquired": "2026-06-23", "term": "short"},
-    {"symbol": "IREN", "quantity": 3.259632, "cost_basis": 52.46, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "IREN", "quantity": 1.518075, "cost_basis": 41.5, "acquired": "2026-08-21", "term": "short"},
-    {"symbol": "IREN", "quantity": 2.93362, "cost_basis": 27.27, "acquired": "2026-10-28", "term": "short"},
-    {"symbol": "APLD", "quantity": 0.590777, "cost_basis": 37.305, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "APLD", "quantity": 0.106675, "cost_basis": 45.84, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "APLD", "quantity": 3.487346, "cost_basis": 45.59, "acquired": "2026-06-23", "term": "short"},
-    {"symbol": "APLD", "quantity": 3.919747, "cost_basis": 42.86, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "APLD", "quantity": 1.04838, "cost_basis": 24.8, "acquired": "2026-09-01", "term": "short"},
-    {"symbol": "APLD", "quantity": 6.391004, "cost_basis": 23.94, "acquired": "2026-09-15", "term": "short"},
-    {"symbol": "APLD", "quantity": 3.15391, "cost_basis": 23.78, "acquired": "2026-10-01", "term": "short"},
-    {"symbol": "CORZ", "quantity": 1.310892, "cost_basis": 22.7, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "CORZ", "quantity": 0.233459, "cost_basis": 26.69, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "CORZ", "quantity": 5.448937, "cost_basis": 29.18, "acquired": "2026-06-23", "term": "short"},
-    {"symbol": "CORZ", "quantity": 5.432471, "cost_basis": 27.98, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "CORZ", "quantity": 10.200426, "cost_basis": 16.47, "acquired": "2026-09-15", "term": "short"},
-    {"symbol": "CRWV", "quantity": 0.485158, "cost_basis": 99.15, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "CRWV", "quantity": 0.08743, "cost_basis": 118.38, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "CRWV", "quantity": 1.449449, "cost_basis": 109.73, "acquired": "2026-06-23", "term": "short"},
-    {"symbol": "CRWV", "quantity": 1.361007, "cost_basis": 102.87, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "CRWV", "quantity": 2.15849, "cost_basis": 66.25, "acquired": "2026-10-14", "term": "short"},
-    {"symbol": "ASML", "quantity": 0.135096, "cost_basis": 1110.32, "acquired": "2025-12-04", "term": "long"},
-    {"symbol": "ASML", "quantity": 0.040469, "cost_basis": 1235.5, "acquired": "2026-01-01", "term": "short"},
-    {"symbol": "ASML", "quantity": 0.000316, "cost_basis": 1515.48, "acquired": "2026-05-06", "term": "short"},
-    {"symbol": "ASML", "quantity": 0.000195, "cost_basis": 1140.19, "acquired": "2026-01-01", "term": "short"},
-    {"symbol": "NBIS", "quantity": 0.022549, "cost_basis": 226.61, "acquired": "2026-05-28", "term": "short"},
-    {"symbol": "NBIS", "quantity": 0.418644, "cost_basis": 226.66, "acquired": "2026-05-28", "term": "short"},
-    {"symbol": "NBIS", "quantity": 0.545566, "cost_basis": 226.59, "acquired": "2026-05-29", "term": "short"},
-    {"symbol": "NBIS", "quantity": 0.165415, "cost_basis": 252.34, "acquired": "2026-06-01", "term": "short"},
-    {"symbol": "NBIS", "quantity": 0.208964, "cost_basis": 191.42, "acquired": "2026-08-11", "term": "short"},
-    {"symbol": "RIOT", "quantity": 0.485206, "cost_basis": 22.405, "acquired": "2026-05-19", "term": "short"},
-    {"symbol": "RIOT", "quantity": 3.534193, "cost_basis": 28.3, "acquired": "2026-06-25", "term": "short"},
-    {"symbol": "RIOT", "quantity": 8.057818, "cost_basis": 20.22, "acquired": "2026-07-13", "term": "short"},
-    {"symbol": "AMD", "quantity": 0.330279, "cost_basis": 505.63, "acquired": "2026-06-26", "term": "short"},
-    {"symbol": "AMAT", "quantity": 0.261869, "cost_basis": 637.72, "acquired": "2026-06-26", "term": "short"},
-    {"symbol": "MRVL", "quantity": 0.626547, "cost_basis": 266.54, "acquired": "2026-06-26", "term": "short"},
-    {"symbol": "VRT", "quantity": 0.544435, "cost_basis": 306.74, "acquired": "2026-06-26", "term": "short"}
+    {
+      "symbol": "NVDA",
+      "quantity": 2.404387,
+      "cost_basis": 190.115,
+      "acquired": "2026-01-05",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 0.432549,
+      "cost_basis": 184.95,
+      "acquired": "2026-01-13",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 1.351533,
+      "cost_basis": 184.975,
+      "acquired": "2026-02-02",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 0.509762,
+      "cost_basis": 179.77,
+      "acquired": "2026-02-27",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 0.827746,
+      "cost_basis": 181.215,
+      "acquired": "2026-03-03",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 0.000459,
+      "cost_basis": 174.15,
+      "acquired": "2026-04-02",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 0.01,
+      "cost_basis": 208.73,
+      "acquired": "2026-06-05",
+      "term": "short"
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 4.284288,
+      "cost_basis": 210.07,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "AVGO",
+      "quantity": 2.084406,
+      "cost_basis": 407.79,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "AVGO",
+      "quantity": 0.677894,
+      "cost_basis": 380.59,
+      "acquired": "2026-06-24",
+      "term": "short"
+    },
+    {
+      "symbol": "AVGO",
+      "quantity": 0.563066,
+      "cost_basis": 358.65,
+      "acquired": "2026-09-21",
+      "term": "short"
+    },
+    {
+      "symbol": "MU",
+      "quantity": 0.656742,
+      "cost_basis": 1142.0,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "MU",
+      "quantity": 0.076589,
+      "cost_basis": 1189.22,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "MU",
+      "quantity": 0.233789,
+      "cost_basis": 906.58,
+      "acquired": "2026-08-06",
+      "term": "short"
+    },
+    {
+      "symbol": "CEG",
+      "quantity": 1.274665,
+      "cost_basis": 275.01,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "GEV",
+      "quantity": 0.314954,
+      "cost_basis": 1111.27,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "GEV",
+      "quantity": 0.048111,
+      "cost_basis": 1039.24,
+      "acquired": "2026-07-17",
+      "term": "short"
+    },
+    {
+      "symbol": "VST",
+      "quantity": 1.826818,
+      "cost_basis": 164.22,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "VST",
+      "quantity": 1.058873,
+      "cost_basis": 141.63,
+      "acquired": "2026-08-05",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.275313,
+      "cost_basis": 252.74,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.048913,
+      "cost_basis": 273.34,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.762636,
+      "cost_basis": 327.81,
+      "acquired": "2026-06-19",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.476531,
+      "cost_basis": 209.85,
+      "acquired": "2026-07-17",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.247414,
+      "cost_basis": 202.09,
+      "acquired": "2026-07-24",
+      "term": "short"
+    },
+    {
+      "symbol": "BE",
+      "quantity": 0.65628,
+      "cost_basis": 228.56,
+      "acquired": "2026-10-16",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 0.555324,
+      "cost_basis": 48.05,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 0.101956,
+      "cost_basis": 60.81,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 2.709343,
+      "cost_basis": 58.69,
+      "acquired": "2026-06-23",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 3.259632,
+      "cost_basis": 52.46,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 1.518075,
+      "cost_basis": 41.5,
+      "acquired": "2026-08-21",
+      "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 2.93362,
+      "cost_basis": 27.27,
+      "acquired": "2026-10-28",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 0.590777,
+      "cost_basis": 37.305,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 0.106675,
+      "cost_basis": 45.84,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 3.487346,
+      "cost_basis": 45.59,
+      "acquired": "2026-06-23",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 3.919747,
+      "cost_basis": 42.86,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 1.04838,
+      "cost_basis": 24.8,
+      "acquired": "2026-09-01",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 6.391004,
+      "cost_basis": 23.94,
+      "acquired": "2026-09-15",
+      "term": "short"
+    },
+    {
+      "symbol": "APLD",
+      "quantity": 3.15391,
+      "cost_basis": 23.78,
+      "acquired": "2026-10-01",
+      "term": "short"
+    },
+    {
+      "symbol": "CORZ",
+      "quantity": 1.310892,
+      "cost_basis": 22.7,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "CORZ",
+      "quantity": 0.233459,
+      "cost_basis": 26.69,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "CORZ",
+      "quantity": 5.448937,
+      "cost_basis": 29.18,
+      "acquired": "2026-06-23",
+      "term": "short"
+    },
+    {
+      "symbol": "CORZ",
+      "quantity": 5.432471,
+      "cost_basis": 27.98,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "CORZ",
+      "quantity": 10.200426,
+      "cost_basis": 16.47,
+      "acquired": "2026-09-15",
+      "term": "short"
+    },
+    {
+      "symbol": "CRWV",
+      "quantity": 0.485158,
+      "cost_basis": 99.15,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "CRWV",
+      "quantity": 0.08743,
+      "cost_basis": 118.38,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "CRWV",
+      "quantity": 1.449449,
+      "cost_basis": 109.73,
+      "acquired": "2026-06-23",
+      "term": "short"
+    },
+    {
+      "symbol": "CRWV",
+      "quantity": 1.361007,
+      "cost_basis": 102.87,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "CRWV",
+      "quantity": 2.15849,
+      "cost_basis": 66.25,
+      "acquired": "2026-10-14",
+      "term": "short"
+    },
+    {
+      "symbol": "ASML",
+      "quantity": 0.135096,
+      "cost_basis": 1110.32,
+      "acquired": "2025-12-04",
+      "term": "long"
+    },
+    {
+      "symbol": "ASML",
+      "quantity": 0.040469,
+      "cost_basis": 1235.5,
+      "acquired": "2026-01-01",
+      "term": "short"
+    },
+    {
+      "symbol": "ASML",
+      "quantity": 0.000316,
+      "cost_basis": 1515.48,
+      "acquired": "2026-05-06",
+      "term": "short"
+    },
+    {
+      "symbol": "ASML",
+      "quantity": 0.000195,
+      "cost_basis": 1140.19,
+      "acquired": "2026-01-01",
+      "term": "short"
+    },
+    {
+      "symbol": "NBIS",
+      "quantity": 0.022549,
+      "cost_basis": 226.61,
+      "acquired": "2026-05-28",
+      "term": "short"
+    },
+    {
+      "symbol": "NBIS",
+      "quantity": 0.418644,
+      "cost_basis": 226.66,
+      "acquired": "2026-05-28",
+      "term": "short"
+    },
+    {
+      "symbol": "NBIS",
+      "quantity": 0.545566,
+      "cost_basis": 226.59,
+      "acquired": "2026-05-29",
+      "term": "short"
+    },
+    {
+      "symbol": "NBIS",
+      "quantity": 0.165415,
+      "cost_basis": 252.34,
+      "acquired": "2026-06-01",
+      "term": "short"
+    },
+    {
+      "symbol": "NBIS",
+      "quantity": 0.208964,
+      "cost_basis": 191.42,
+      "acquired": "2026-08-11",
+      "term": "short"
+    },
+    {
+      "symbol": "RIOT",
+      "quantity": 0.485206,
+      "cost_basis": 22.405,
+      "acquired": "2026-05-19",
+      "term": "short"
+    },
+    {
+      "symbol": "RIOT",
+      "quantity": 3.534193,
+      "cost_basis": 28.3,
+      "acquired": "2026-06-25",
+      "term": "short"
+    },
+    {
+      "symbol": "RIOT",
+      "quantity": 8.057818,
+      "cost_basis": 20.22,
+      "acquired": "2026-07-13",
+      "term": "short"
+    },
+    {
+      "symbol": "AMD",
+      "quantity": 0.330279,
+      "cost_basis": 505.63,
+      "acquired": "2026-06-26",
+      "term": "short"
+    },
+    {
+      "symbol": "AMAT",
+      "quantity": 0.261869,
+      "cost_basis": 637.72,
+      "acquired": "2026-06-26",
+      "term": "short"
+    },
+    {
+      "symbol": "MRVL",
+      "quantity": 0.626547,
+      "cost_basis": 266.54,
+      "acquired": "2026-06-26",
+      "term": "short"
+    },
+    {
+      "symbol": "VRT",
+      "quantity": 0.544435,
+      "cost_basis": 306.74,
+      "acquired": "2026-06-26",
+      "term": "short"
+    }
   ],
   "cash_pct": 6.67,
   "drawdown": 0.3511
