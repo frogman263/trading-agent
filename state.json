@@ -1,13 +1,13 @@
 {
   "account_number": "926627357",
-  "account_value": 6999.96,
-  "buying_power": 447.82,
+  "account_value": 7473.12,
+  "buying_power": 449.12,
   "cash": 447.82,
   "high_water_mark": 10338.52,
-  "prior_session_value": 6999.96,
+  "prior_session_value": 7473.12,
   "last_trade_date": "2026-11-03",
   "trades_today": 0,
-  "last_updated": "2026-11-30T16:07:28Z",
+  "last_updated": "2026-12-01T16:06:42Z",
   "build_phase": "active",
   "schema_version": "1.2",
   "drawdown_pct": 35.11,
@@ -15,130 +15,76 @@
   "pending_proposals": {},
   "positions": {
     "NVDA": {
-      "value": 1471.34,
-      "pct": 0.210193,
-      "shares": 9.832297,
-      "price": 148.2,
-      "avg_cost": 196.64
+      "value": 1561.27,
+      "pct": 0.208918
     },
     "AVGO": {
-      "value": 1082.07,
-      "pct": 0.154582,
-      "shares": 3.334114,
-      "price": 310.8,
-      "avg_cost": 393.85
+      "value": 1137.93,
+      "pct": 0.15227
     },
     "MU": {
-      "value": 664.1,
-      "pct": 0.094873,
-      "shares": 0.967392,
-      "price": 637.52,
-      "avg_cost": 1088.85
+      "value": 686.65,
+      "pct": 0.091883
     },
     "CEG": {
-      "value": 304.14,
-      "pct": 0.043449,
-      "shares": 1.276686,
-      "price": 234.77,
-      "avg_cost": 274.99
+      "value": 317.82,
+      "pct": 0.042528
     },
     "GEV": {
-      "value": 278.59,
-      "pct": 0.039798,
-      "shares": 0.363271,
-      "price": 725.4812,
-      "avg_cost": 1101.6
+      "value": 284.94,
+      "pct": 0.038129
     },
     "VST": {
-      "value": 362.99,
-      "pct": 0.051856,
-      "shares": 2.893021,
-      "price": 122.0,
-      "avg_cost": 155.92
+      "value": 376.48,
+      "pct": 0.050378
     },
     "BE": {
-      "value": 430.09,
-      "pct": 0.061442,
-      "shares": 2.466602,
-      "price": 161.1,
-      "avg_cost": 256.61
+      "value": 549.19,
+      "pct": 0.073489
     },
     "RIOT": {
-      "value": 222.04,
-      "pct": 0.03172,
-      "shares": 12.077217,
-      "price": 17.345,
-      "avg_cost": 22.68
+      "value": 242.15,
+      "pct": 0.032403
     },
     "CORZ": {
-      "value": 272.87,
-      "pct": 0.038982,
-      "shares": 22.626185,
-      "price": 11.175,
-      "avg_cost": 22.76
+      "value": 295.16,
+      "pct": 0.039496
     },
     "IREN": {
-      "value": 162.2,
-      "pct": 0.023171,
-      "shares": 11.079043,
-      "price": 13.395,
-      "avg_cost": 45.66
+      "value": 182.25,
+      "pct": 0.024387
     },
     "CRWV": {
-      "value": 259.3,
-      "pct": 0.037043,
-      "shares": 5.540514,
-      "price": 42.6299,
-      "avg_cost": 90.33
+      "value": 287.0,
+      "pct": 0.038404
     },
     "NBIS": {
-      "value": 130.67,
-      "pct": 0.018667,
-      "shares": 1.361138,
-      "price": 87.83,
-      "avg_cost": 224.34
+      "value": 144.02,
+      "pct": 0.019272
     },
     "APLD": {
-      "value": 254.0,
-      "pct": 0.036287,
-      "shares": 18.697441,
-      "price": 12.86,
-      "avg_cost": 32.51
+      "value": 287.75,
+      "pct": 0.038505
     },
     "ASML": {
-      "value": 235.37,
-      "pct": 0.033625,
-      "shares": 0.176481,
-      "price": 1305.42,
-      "avg_cost": 1141.14
+      "value": 231.89,
+      "pct": 0.03103
     },
     "AMD": {
-      "value": 142.52,
-      "pct": 0.02036,
-      "shares": 0.330279,
-      "price": 415.12,
-      "avg_cost": 505.63
+      "value": 151.44,
+      "pct": 0.020265
     },
     "AMAT": {
-      "value": 88.44,
-      "pct": 0.012635,
-      "shares": 0.262582,
-      "price": 313.43,
-      "avg_cost": 637.06
+      "value": 88.33,
+      "pct": 0.01182
     },
     "MRVL": {
-      "value": 89.76,
-      "pct": 0.012823,
-      "shares": 0.626885,
-      "price": 138.04,
-      "avg_cost": 266.52
+      "value": 95.21,
+      "pct": 0.01274
     },
     "VRT": {
-      "value": 101.65,
-      "pct": 0.014521,
-      "shares": 0.544555,
-      "price": 176.97,
-      "avg_cost": 306.73
+      "value": 108.03,
+      "pct": 0.014456
     }
   },
   "tax_lots": [
