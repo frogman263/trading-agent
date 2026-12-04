@@ -1,107 +1,107 @@
 {
   "account_number": "926627357",
-  "account_value": 7425.53,
+  "account_value": 7022.06,
   "buying_power": 449.12,
-  "cash": 447.82,
+  "cash": 449.12,
   "high_water_mark": 10338.52,
-  "prior_session_value": 7425.53,
+  "prior_session_value": 7022.06,
   "last_trade_date": "2026-11-03",
   "trades_today": 0,
-  "last_updated": "2026-12-02T16:06:39.441958+00:00",
+  "last_updated": "2026-12-04T16:06:31.376784+00:00",
   "build_phase": "active",
   "schema_version": "1.2",
-  "drawdown_pct": 35.11,
-  "notes": "Session 2026-11-27: NO TRADES - DRAWDOWN FULL STOP (35.11%). Account $6,709.08 vs HWM $10,338.52. Loss from peak: -$3,629.44. P&L vs prior: +$16.90. Black Friday (early close 1PM ET). Manual reset required. Last trade: 2026-11-03.",
+  "drawdown_pct": 32.08,
+  "notes": "Session 2026-12-04: NO TRADES - DRAWDOWN FULL STOP (32.08%). Account $7,022.06 vs HWM $10,338.52. Loss from peak: -$3,316.46. P&L vs prior session: -$403.47 (broad tech selloff today). Full stop active since 2026-11-27. Manual reset required. Last trade: 2026-11-03.",
   "pending_proposals": {},
   "positions": {
     "NVDA": {
-      "value": 1485.41,
-      "pct": 20.0041,
+      "value": 1353.12,
+      "pct": 19.2696,
       "lots": []
     },
     "AVGO": {
-      "value": 1128.93,
-      "pct": 15.2034,
+      "value": 1048.55,
+      "pct": 14.9322,
       "lots": []
     },
     "MU": {
-      "value": 707.81,
-      "pct": 9.5321,
+      "value": 691.29,
+      "pct": 9.8445,
       "lots": []
     },
     "CEG": {
-      "value": 330.65,
-      "pct": 4.4529,
+      "value": 320.54,
+      "pct": 4.5648,
       "lots": []
     },
     "GEV": {
-      "value": 294.41,
-      "pct": 3.9648,
+      "value": 283.35,
+      "pct": 4.0351,
       "lots": []
     },
     "VST": {
-      "value": 386.45,
-      "pct": 5.2043,
+      "value": 370.86,
+      "pct": 5.2814,
       "lots": []
     },
     "BE": {
-      "value": 551.61,
-      "pct": 7.4286,
+      "value": 526.18,
+      "pct": 7.4932,
       "lots": []
     },
     "RIOT": {
-      "value": 244.32,
-      "pct": 3.2903,
+      "value": 226.33,
+      "pct": 3.2231,
       "lots": []
     },
     "CORZ": {
-      "value": 286.9,
-      "pct": 3.8637,
+      "value": 260.86,
+      "pct": 3.7149,
       "lots": []
     },
     "IREN": {
-      "value": 176.66,
-      "pct": 2.3791,
+      "value": 156.6,
+      "pct": 2.2301,
       "lots": []
     },
     "CRWV": {
-      "value": 285.87,
-      "pct": 3.8498,
+      "value": 265.45,
+      "pct": 3.7802,
       "lots": []
     },
     "NBIS": {
-      "value": 135.7,
-      "pct": 1.8275,
+      "value": 136.96,
+      "pct": 1.9504,
       "lots": []
     },
     "APLD": {
-      "value": 286.82,
-      "pct": 3.8626,
+      "value": 271.11,
+      "pct": 3.8608,
       "lots": []
     },
     "ASML": {
-      "value": 231.06,
-      "pct": 3.1117,
+      "value": 234.03,
+      "pct": 3.3328,
       "lots": []
     },
     "AMD": {
-      "value": 151.52,
-      "pct": 2.0405,
+      "value": 146.22,
+      "pct": 2.0823,
       "lots": []
     },
     "AMAT": {
-      "value": 86.9,
-      "pct": 1.1703,
+      "value": 84.15,
+      "pct": 1.1984,
       "lots": []
     },
     "MRVL": {
       "value": 94.42,
-      "pct": 1.2716,
+      "pct": 1.3446,
       "lots": []
     },
     "VRT": {
-      "value": 108.64,
-      "pct": 1.4631,
+      "value": 103.95,
+      "pct": 1.4803,
       "lots": []
     }
   },
@@ -555,6 +555,6 @@
       "term": "short"
     }
   ],
-  "cash_pct": 6.67,
-  "drawdown": 0.3511
+  "cash_pct": 6.4,
+  "drawdown": 0.3208
 }
