@@ -1,17 +1,17 @@
 {
   "account_number": "926627357",
-  "account_value": 6681.47,
+  "account_value": 7415.66,
   "buying_power": 449.13,
   "cash": 449.13,
   "high_water_mark": 10338.52,
-  "prior_session_value": 6681.47,
+  "prior_session_value": 7415.66,
   "last_trade_date": "2026-11-03",
   "trades_today": 0,
-  "last_updated": "2026-12-11T16:05:57.303043+00:00",
+  "last_updated": "2026-12-18T16:09:37.339067+00:00",
   "build_phase": "active",
   "schema_version": "1.2",
-  "drawdown_pct": 35.37,
-  "notes": "Session 2026-12-11: NO TRADES - DRAWDOWN FULL STOP (35.37%). Account $6,681.47 vs HWM $10,338.52. Loss from peak: -$3,657.05. P&L vs prior: $+84.27. Manual reset required.",
+  "drawdown_pct": 28.27,
+  "notes": "Session 2026-12-18: NO TRADES - DRAWDOWN FULL STOP (28.27%). Account $7,415.66 vs HWM $10,338.52. P&L vs prior: +$734.19. Manual reset required.",
   "pending_proposals": {},
   "positions": {
     "NVDA": {
