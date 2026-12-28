@@ -1,16 +1,16 @@
 {
   "account_number": "926627357",
-  "account_value": 7539.08,
-  "buying_power": 449.13,
-  "cash": 449.13,
+  "account_value": 7372.89,
+  "buying_power": 374.13,
+  "cash": 374.13,
   "high_water_mark": 7539.08,
-  "prior_session_value": 7539.08,
-  "last_trade_date": "2026-11-03",
-  "trades_today": 0,
-  "last_updated": "2026-12-24T16:20:00+00:00",
+  "prior_session_value": 7372.89,
+  "last_trade_date": "2026-12-28",
+  "trades_today": 1,
+  "last_updated": "2026-12-28T16:11:00+00:00",
   "build_phase": "active",
   "schema_version": "1.2",
-  "drawdown_pct": 0.0,
+  "drawdown_pct": 0.022,
   "notes": "2026-12-24: Manual drawdown reset by user. HWM reset from $10338.52 to $7539.08. Full stop cleared; trading may resume.",
   "pending_proposals": {},
   "positions": {
@@ -589,8 +589,15 @@
       "cost_basis": 306.74,
       "acquired": "2026-06-26",
       "term": "short"
+    },
+    {
+      "symbol": "IREN",
+      "quantity": 5.586592,
+      "cost_basis": 13.425,
+      "acquired": "2026-12-28",
+      "term": "short"
     }
   ],
-  "cash_pct": 6.72,
-  "drawdown": 0.3537
+  "cash_pct": 5.07,
+  "drawdown": 0.022
 }
