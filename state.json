@@ -1,143 +1,143 @@
 {
   "account_number": "926627357",
-  "account_value": 7539.08,
-  "buying_power": 449.13,
-  "cash": 449.13,
+  "account_value": 7486.82,
+  "buying_power": 374.13,
+  "cash": 600.13,
   "high_water_mark": 7539.08,
-  "prior_session_value": 7539.08,
-  "last_trade_date": "2026-11-03",
-  "trades_today": 0,
-  "last_updated": "2026-12-24T16:20:00+00:00",
+  "prior_session_value": 7486.82,
+  "last_trade_date": "2026-12-29",
+  "trades_today": 1,
+  "last_updated": "2026-12-29T16:25:00+00:00",
   "build_phase": "active",
   "schema_version": "1.2",
-  "drawdown_pct": 0.0,
+  "drawdown_pct": 0.69,
   "notes": "2026-12-24: Manual drawdown reset by user. HWM reset from $10338.52 to $7539.08. Full stop cleared; trading may resume.",
   "pending_proposals": {},
   "positions": {
     "NVDA": {
       "qty": 9.851189,
-      "price": 125.0,
-      "value": 1231.4,
-      "pct": 0.1843,
+      "price": 141.291,
+      "value": 1391.88,
+      "pct": 0.1859,
       "lots": []
     },
     "AVGO": {
-      "qty": 3.334114,
-      "price": 344.2,
-      "value": 1147.6,
-      "pct": 0.1718,
+      "qty": 2.780349,
+      "price": 403.75,
+      "value": 1122.57,
+      "pct": 0.1499,
       "lots": []
     },
     "MU": {
       "qty": 0.967392,
-      "price": 750.015,
-      "value": 725.56,
-      "pct": 0.1086,
+      "price": 729.66,
+      "value": 705.87,
+      "pct": 0.0943,
       "lots": []
     },
     "CEG": {
       "qty": 1.276686,
-      "price": 228.335,
-      "value": 291.51,
-      "pct": 0.0436,
+      "price": 278.98,
+      "value": 356.17,
+      "pct": 0.0476,
       "lots": []
     },
     "GEV": {
       "qty": 0.363271,
-      "price": 687.08,
-      "value": 249.6,
-      "pct": 0.0374,
+      "price": 810.8,
+      "value": 294.54,
+      "pct": 0.0393,
       "lots": []
     },
     "VST": {
-      "qty": 2.893021,
-      "price": 129.38,
-      "value": 374.3,
-      "pct": 0.056,
+      "qty": 2.897568,
+      "price": 147.2901,
+      "value": 426.78,
+      "pct": 0.057,
       "lots": []
     },
     "BE": {
       "qty": 2.466602,
-      "price": 175.75,
-      "value": 433.51,
-      "pct": 0.0649,
+      "price": 214.57,
+      "value": 529.26,
+      "pct": 0.0707,
       "lots": []
     },
     "RIOT": {
       "qty": 12.077217,
-      "price": 17.42,
-      "value": 210.39,
-      "pct": 0.0315,
+      "price": 18.025,
+      "value": 217.69,
+      "pct": 0.0291,
       "lots": []
     },
     "CORZ": {
       "qty": 22.626185,
-      "price": 10.95,
-      "value": 247.76,
-      "pct": 0.0371,
+      "price": 11.4614,
+      "value": 259.33,
+      "pct": 0.0346,
       "lots": []
     },
     "IREN": {
-      "qty": 11.079043,
-      "price": 12.535,
-      "value": 138.88,
-      "pct": 0.0208,
+      "qty": 16.665635,
+      "price": 14.1801,
+      "value": 236.32,
+      "pct": 0.0316,
       "lots": []
     },
     "CRWV": {
       "qty": 5.540514,
-      "price": 41.62,
-      "value": 230.6,
-      "pct": 0.0345,
+      "price": 57.265,
+      "value": 317.28,
+      "pct": 0.0424,
       "lots": []
     },
     "NBIS": {
       "qty": 1.361138,
-      "price": 84.72,
-      "value": 115.32,
-      "pct": 0.0173,
+      "price": 92.105,
+      "value": 125.37,
+      "pct": 0.0167,
       "lots": []
     },
     "APLD": {
       "qty": 18.697441,
-      "price": 11.02,
-      "value": 206.05,
-      "pct": 0.0308,
+      "price": 11.9772,
+      "value": 223.94,
+      "pct": 0.0299,
       "lots": []
     },
     "ASML": {
       "qty": 0.176481,
-      "price": 1295.0,
-      "value": 228.54,
-      "pct": 0.0342,
+      "price": 1384.21,
+      "value": 244.29,
+      "pct": 0.0326,
       "lots": []
     },
     "AMD": {
       "qty": 0.330279,
-      "price": 413.285,
-      "value": 136.5,
-      "pct": 0.0204,
+      "price": 480.11,
+      "value": 158.57,
+      "pct": 0.0212,
       "lots": []
     },
     "AMAT": {
       "qty": 0.262582,
-      "price": 304.43,
-      "value": 79.94,
-      "pct": 0.012,
+      "price": 299.79,
+      "value": 78.72,
+      "pct": 0.0105,
       "lots": []
     },
     "MRVL": {
       "qty": 0.626885,
-      "price": 147.385,
-      "value": 92.39,
-      "pct": 0.0138,
+      "price": 159.575,
+      "value": 100.04,
+      "pct": 0.0134,
       "lots": []
     },
     "VRT": {
       "qty": 0.54482,
-      "price": 169.81,
-      "value": 92.52,
-      "pct": 0.0138,
+      "price": 184.2149,
+      "value": 100.36,
+      "pct": 0.0134,
       "lots": []
     }
   },
@@ -591,6 +591,6 @@
       "term": "short"
     }
   ],
-  "cash_pct": 6.72,
-  "drawdown": 0.3537
+  "cash_pct": 8.02,
+  "drawdown": 0.0069
 }
